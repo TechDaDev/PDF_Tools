@@ -1,0 +1,11 @@
+streamlit
+pypdf
+pymupdf
+pdf2image
+pillow
+python-docx
+reportlab
+pikepdf
+img2pdf
+pdfplumber
+python-pptx
